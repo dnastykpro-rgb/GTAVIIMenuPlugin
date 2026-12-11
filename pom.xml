@@ -9,12 +9,14 @@
         <maven.compiler.source>21</maven.compiler.source>
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <paper.host>repo.papermc.io</paper.host>
+        <paper.path>repository/maven-public/</paper.path>
     </properties>
 
     <repositories>
         <repository>
             <id>papermc</id>
-            <url>https://papermc.io</url>
+            <url>https://${paper.host}/${paper.path}</url>
         </repository>
     </repositories>
 

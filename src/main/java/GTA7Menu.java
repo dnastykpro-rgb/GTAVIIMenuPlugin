@@ -438,7 +438,6 @@ public class GTA7Menu extends JavaPlugin implements Listener {
             as.setInvisible(true);
             as.setGravity(false);
             as.setMarker(true);
-            as.setTeleportDuration(1);
         });
 
         TextDisplay minimapDisplay = w.spawn(p.getLocation(), TextDisplay.class, td -> {

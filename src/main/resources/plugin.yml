@@ -1,0 +1,10 @@
+name: GTA7Menu
+version: 1.0
+main: GTA7Menu
+api-version: '1.21'
+softdepend: [Multiverse-Core, AuthMe, packetevents]
+commands:
+  gta7:
+    description: Управление меню GTA 7
+  cam:
+    description: Сменить ракурс камеры (как на V в GTA 5)
